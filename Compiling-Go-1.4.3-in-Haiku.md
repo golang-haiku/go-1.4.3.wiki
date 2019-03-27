@@ -1,5 +1,3 @@
-# Compiling Go 1.4.3 in Haiku
-
 This page will help you through to setting up and building the Go compiler on Haiku.
 
 ## Requirements:
