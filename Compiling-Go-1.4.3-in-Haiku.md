@@ -1,4 +1,4 @@
-This page will help you through to setting up and building the Go compiler on Haiku.
+This page will help you through to setting up and building the Go compiler for the Haiku Operating System.
 
 ## Requirements:
 
@@ -35,4 +35,4 @@ Installed Go for haiku/amd64 in /boot/home/go1.4.3
 Installed commands in /boot/home/go1.4.3-upstream/bin
 ```
 
-Then Go has successfully built on your system!
+Then Go has successfully been built on your system!
