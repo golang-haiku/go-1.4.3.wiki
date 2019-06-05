@@ -4,11 +4,14 @@ This page will help you through to setting up and building the Go compiler for t
 
   * Intel CPU (AMD PCs are untested) 
   * 2GB of RAM or higher
-  * 64 Bit Haiku Beta (hrev52XXX or greater)
+  * 64 Bit Haiku Beta Nightly (hrev53136 or greater)
   * GCC 6+ / Clang 5.0.0+
   * Git
 
 Note: 32 bit Haiku is not supported yet, but it is planned in the future.
+
+If you are using a system that is lower than hrev53136 before this [commit](https://git.haiku-os.org/haiku/commit/?id=7132b79eafd69cced14f028f227936b9eca4de48) then you must compile Go with DISABLE_ASLR=1
+due to a memory limitation in the system allocator. Since the switch to the new allocator (rpmalloc) in higher versions, this environment variable is not required. 
 
 ## Building
 
@@ -24,9 +27,7 @@ Next, go into the 'src' folder.
 
 To start the build, run this command:
 
-`DISABLE_ASLR=1 ./make.bash`
-
-There is a known bug that happens on systems that have less than 2GB of RAM (especially for 32 bit users). The build crashes with a message reporting 'address space conflict'. If this message keeps coming up, try passing in DISABLE_ASLR=1 when building.
+./make.bash`
 
 If you see this message:
 
