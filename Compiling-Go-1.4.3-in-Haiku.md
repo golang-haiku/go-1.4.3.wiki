@@ -10,8 +10,8 @@ This page will help you through to setting up and building the Go compiler for t
 
 Note: 32 bit Haiku is not supported yet, but it is planned in the future.
 
-If you are using a system that is lower than hrev53136 before this [commit](https://git.haiku-os.org/haiku/commit/?id=7132b79eafd69cced14f028f227936b9eca4de48) then you must compile Go with DISABLE_ASLR=1
-due to a memory limitation in the system allocator. Since the switch to the new allocator (rpmalloc) in higher versions, this environment variable is not required. 
+If you are using a system that is in between hrev53136-hrev53600 this [commit](https://git.haiku-os.org/haiku/commit/?id=7132b79eafd69cced14f028f227936b9eca4de48) then you must compile Go with DISABLE_ASLR=1
+due to a memory limitation in the system allocator. If a new version of Haiku with a new allocator, overcomes the hoard2 allocator limitations, then this environment variable will not required.
 
 ## Building
 
@@ -27,7 +27,7 @@ Next, go into the 'src' folder.
 
 To start the build, run this command:
 
-./make.bash`
+`./make.bash`
 
 If you see this message:
 
